@@ -10,8 +10,7 @@ draw.py to paint it, store the bytes, and double-check what landed
 on disk before reporting back.
 
 The destination folder is made when it does not exist yet. This
-script never removes a folder, and it never clears one out either.
-"""
+script never removes a folder, and it never clears one out either."""
 
 import os, sys
 from hashlib import sha256
